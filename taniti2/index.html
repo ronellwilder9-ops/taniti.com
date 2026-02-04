@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Visit Taniti</title>
+
+<!-- External shared styles -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Page specific modern styling -->
+<style>
+/* Page layout enhancements */
+body {
+  background: linear-gradient(to bottom #e0f7fa #ffffff);
+}
+
+/* Hero section upgrade */
+.hero {
+  background: linear-gradient(135deg #0a9396 #94d2bd);
+  color: white;
+  padding: 70px 20px;
+  text-align: center;
+  border-radius: 0 0 30px 30px;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 25px;
+}
+
+/* Button styling */
+.hero button {
+  background-color: #ee9b00;
+  color: white;
+  font-size: 1em;
+  padding: 14px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s transform 0.3s;
+}
+
+.hero button:hover {
+  background-color: #ca6702;
+  transform: scale(1.05);
+}
+
+/* Content card styling */
+.content {
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0 0 0 0.1);
+}
+
+.content h3 {
+  font-size: 1.8em;
+  color: #005f73;
+  text-align: center;
+}
+
+/* Feature list */
+.content ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit minmax(200px 1fr));
+  gap: 20px;
+  padding: 30px;
+  list-style: none;
+}
+
+.content li {
+  background: #edf6f9;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 1.1em;
+  transition: transform 0.3s box-shadow 0.3s;
+}
+
+.content li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0 0 0 0.15);
+}
+
+/* Footer enhancement */
+footer {
+  margin-top: 60px;
+  font-size: 0.9em;
+  letter-spacing: 1px;
+}
+</style>
+
+<script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <h1>Visit Taniti</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="activities.html">Things To Do</a>
+    <a href="lodging.html">Lodging</a>
+    <a href="transport.html">Transportation</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Discover a Tropical Island Paradise</h2>
+  <p>Taniti offers beaches rainforests and adventure</p>
+  <button onclick="goPlan()">Plan Your Trip</button>
+</section>
+
+<section class="content">
+  <h3>Why Visit Taniti</h3>
+  <ul>
+    <li>White sand beaches</li>
+    <li>Lush tropical rainforests</li>
+    <li>Volcano tours</li>
+    <li>Safe welcoming community</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Taniti Tourism Board</p>
+</footer>
+
+</body>
+</html>

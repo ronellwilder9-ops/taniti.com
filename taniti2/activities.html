@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width initial-scale=1.0">
+<title>Things To Do</title>
+
+<!-- Shared global styles -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Page specific modern styling -->
+<style>
+/* Background */
+body {
+  background: linear-gradient(to bottom #e0f7fa #ffffff);
+}
+
+/* Main content layout */
+.content {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 30px;
+}
+
+/* Section cards */
+.activity-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 35px;
+  box-shadow: 0 12px 30px rgba(0 0 0 0.12);
+}
+
+/* Headings */
+.activity-card h3 {
+  color: #005f73;
+  font-size: 1.9em;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Lists */
+.activity-card ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit minmax(220px 1fr));
+  gap: 18px;
+  list-style: none;
+  padding: 0;
+}
+
+.activity-card li {
+  background: #edf6f9;
+  padding: 18px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 1.05em;
+  transition: transform 0.3s box-shadow 0.3s;
+}
+
+.activity-card li:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0 0 0 0.15);
+}
+
+/* Location note */
+.location-note {
+  background: #94d2bd;
+  color: #003845;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 1.05em;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .activity-card {
+    padding: 22px;
+  }
+
+  .activity-card h3 {
+    font-size: 1.6em;
+  }
+
+  .location-note {
+    font-size: 1em;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Things To Do</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="lodging.html">Lodging</a>
+<a href="transport.html">Transportation</a>
+<a href="faq.html">FAQ</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="content">
+
+  <div class="activity-card">
+    <h3>Nature and Adventure</h3>
+    <ul>
+      <li>Beach relaxation</li>
+      <li>Rainforest hikes</li>
+      <li>Volcano visits</li>
+      <li>Snorkeling</li>
+      <li>Fishing tours</li>
+      <li>Zip lining</li>
+    </ul>
+  </div>
+
+  <div class="activity-card">
+    <h3>Entertainment and Culture</h3>
+    <ul>
+      <li>History museum</li>
+      <li>Art galleries</li>
+      <li>Pubs and microbrewery</li>
+      <li>Dance club</li>
+      <li>Movies arcade and bowling</li>
+      <li>Golf course opening soon</li>
+    </ul>
+  </div>
+
+  <div class="location-note">
+    Many activities are located in Merriton Landing near Yellow Leaf Bay.
+  </div>
+
+</section>
+
+<footer>
+<p>Experience Taniti</p>
+</footer>
+
+</body>
+</html>
